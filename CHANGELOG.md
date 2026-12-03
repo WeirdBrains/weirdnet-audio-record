@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-03
+
 ### Added
 
 - `SourceKind::Talkback`: a person's talkback voice in a take, kept beside the music and never in the mix.
