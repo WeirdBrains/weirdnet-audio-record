@@ -16,6 +16,8 @@ pub enum SourceKind {
     DeviceOutput,
     /// A mix recorded as it was heard.
     Mix,
+    /// A person's talkback voice: kept beside the music, never in the mix.
+    Talkback,
 }
 
 /// One source in the manifest.

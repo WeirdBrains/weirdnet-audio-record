@@ -178,3 +178,13 @@ fn a_take_writes_and_loads_and_re_exports_after_a_trim() {
     let _ = std::fs::remove_dir_all(&dir);
     let _ = std::fs::remove_dir_all(&out);
 }
+
+#[test]
+fn talkback_is_kept_beside_the_music_and_never_mixed() {
+    let mut t = Take::new("take-tb", SR);
+    t.add("dm1", SourceKind::Stem, stem(0, ramp(10, 1.0)), lat(0), None).unwrap();
+    t.add("voice", SourceKind::Talkback, stem(0, vec![0.5; 10]), lat(0), None).unwrap();
+    let m = t.render_mix().unwrap();
+    assert_eq!(m, t.aligned("dm1").unwrap(), "the mix is the music only");
+    assert_eq!(t.aligned("voice").unwrap(), vec![0.5; 10], "the voice is in the take on its own");
+}
