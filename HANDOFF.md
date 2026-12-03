@@ -2,6 +2,10 @@
 
 Running log for [weirdnet-audio-record](https://github.com/WeirdBrains/weirdnet-audio-record), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-02 - Released 0.1.0
+
+Tag v0.1.0, release commit fb7a2f4, published on crates.io after green CI on a0f5eba.
+
 ## 2026-12-02 - First version
 
 **What changed:** the whole crate: `StemRecorder` and `Stem` (gaps, repeats), `Take` with `Manifest` and `SourceEntry` (kind, latency record, offset, trim, group), `aligned`, `render_mix`, `write`, `load`, `export_aligned`, `mix`, `estimate_offset`, the `wav` module, and the `headless` example.
