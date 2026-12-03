@@ -1,0 +1,31 @@
+[package]
+name = "weirdnet-audio-record"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Recording for Weirdnet audio: stems, device outputs and a mix from streams, latency records, take manifests with per-source offsets, gap handling, alignment and re-alignment on export."
+authors = ["Weird Brains LLC"]
+license = "BSD-3-Clause"
+repository = "https://github.com/WeirdBrains/weirdnet-audio-record"
+documentation = "https://docs.rs/weirdnet-audio-record"
+readme = "README.md"
+keywords = ["audio", "recording", "stems", "wav", "weirdnet"]
+categories = ["multimedia::audio"]
+include = ["src/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+
+[dependencies]
+weirdnet-audio-stream = "0.1"
+weirdnet-audio-route = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }

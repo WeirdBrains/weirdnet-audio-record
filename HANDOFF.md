@@ -1,0 +1,15 @@
+# Handoff
+
+Running log for [weirdnet-audio-record](https://github.com/WeirdBrains/weirdnet-audio-record), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
+
+## 2026-12-02 - First version
+
+**What changed:** the whole crate: `StemRecorder` and `Stem` (gaps, repeats), `Take` with `Manifest` and `SourceEntry` (kind, latency record, offset, trim, group), `aligned`, `render_mix`, `write`, `load`, `export_aligned`, `mix`, `estimate_offset`, the `wav` module, and the `headless` example.
+
+**Checks:** `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`, `cargo test` (8 tests: gaps and repeats, stems from stream frames with a lost frame, equal lengths and mix equals the sum, latency and trim alignment, offset recovery for several simulated latencies, refusals, WAV round trip, take write, load and re-export after a trim), `cargo run --example headless`.
+
+**Not tested:** recording from real devices or over the network for a long take; memory use for long takes (everything is held in memory).
+
+**What's left:** streaming to disk for long takes; reading the sender reports planned in weirdnet-audio-stream to fill latency records automatically; a resampler for sources at other rates.
+
+**Next:** the drum machine's P6e headless recorder and the monitor app (S1b) record through this crate.
