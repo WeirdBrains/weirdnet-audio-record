@@ -2,7 +2,7 @@
 
 Running log for [weirdnet-audio-record](https://github.com/WeirdBrains/weirdnet-audio-record), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
-## 2026-12-03: v0.2.0 released (talkback kind)
+## 2026-12-03 - Released 0.2.0: talkback kind
 
 - Released `weirdnet-audio-record` 0.2.0 (tag v0.2.0) after green CI on 06c78f7. On [crates.io](https://crates.io/crates/weirdnet-audio-record/0.2.0).
 - What changed: `SourceKind::Talkback`, a talkback voice kept in a take beside the music and never in the mix (SongNotes C6). A new variant, hence 0.2.0; no user matched the enum exhaustively.
