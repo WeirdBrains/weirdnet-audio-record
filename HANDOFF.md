@@ -2,6 +2,10 @@
 
 Running log for [weirdnet-audio-record](https://github.com/WeirdBrains/weirdnet-audio-record), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-04 - Released 0.3.0: streams from weirdnet-streaming
+
+Tag v0.3.0, published on crates.io after green CI on 299cfc5. `Frame` and `StreamInfo` in the API are now the types of weirdnet-streaming 0.1 (the successor of weirdnet-audio-stream), a breaking change, so a minor bump.
+
 ## 2026-12-03 - Released 0.2.0: talkback kind
 
 - Released `weirdnet-audio-record` 0.2.0 (tag v0.2.0) after green CI on 06c78f7. On [crates.io](https://crates.io/crates/weirdnet-audio-record/0.2.0).
