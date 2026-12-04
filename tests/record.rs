@@ -1,6 +1,6 @@
 //! Stems, gaps, takes, alignment, mixes, offsets and files.
 use weirdnet_audio_record::*;
-use weirdnet_audio_stream::{BufferPolicy, Frame, Publisher, StreamEvent, StreamInfo};
+use weirdnet_streaming::{BufferPolicy, Frame, Publisher, StreamEvent, StreamInfo};
 
 const SR: u32 = 48_000;
 

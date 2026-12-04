@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Breaking: streams now come from `weirdnet-streaming` 0.1 (the successor of `weirdnet-audio-stream`), so `Frame` and `StreamInfo` in the API are its types.
+
 ## [0.2.0] - 2026-12-03
 
 ### Added

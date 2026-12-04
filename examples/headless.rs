@@ -1,7 +1,7 @@
 //! A headless recorder: two live sources in this process, recorded into a take with a stem
 //! each and a mix, written to a folder (the first argument, or a temporary folder).
 use weirdnet_audio_record::*;
-use weirdnet_audio_stream::{BufferPolicy, Frame, Publisher, StreamEvent, StreamInfo};
+use weirdnet_streaming::{BufferPolicy, Frame, Publisher, StreamEvent, StreamInfo};
 
 fn main() -> Result<(), RecordError> {
     let sr = 48_000u32;

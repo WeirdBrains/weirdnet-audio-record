@@ -20,6 +20,6 @@ Tag v0.1.0, release commit fb7a2f4, published on crates.io after green CI on a0f
 
 **Not tested:** recording from real devices or over the network for a long take; memory use for long takes (everything is held in memory).
 
-**What's left:** streaming to disk for long takes; reading the sender reports planned in weirdnet-audio-stream to fill latency records automatically; a resampler for sources at other rates.
+**What's left:** streaming to disk for long takes; reading the sender reports planned in weirdnet-streaming to fill latency records automatically; a resampler for sources at other rates.
 
 **Next:** the drum machine's P6e headless recorder and the monitor app (S1b) record through this crate.

@@ -1,6 +1,6 @@
 //! One source's audio, placed by position.
 use serde::{Deserialize, Serialize};
-use weirdnet_audio_stream::{Frame, StreamInfo};
+use weirdnet_streaming::{Frame, StreamInfo};
 
 /// Missing audio, filled with silence.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
